@@ -108,7 +108,7 @@ export const POSTCODE_REGEXES: Map<string, RegExp> = new Map([
   [CountryCode.RO, /^\d{6}$/],
   [CountryCode.RU, /^\d{6}$/],
   [CountryCode.SM, /^4789\d$/],
-  [CountryCode.SA, /^\d{5}$/],
+  [CountryCode.SA, /^\d{5}(-\d{4})?$/],
   [CountryCode.SN, /^\d{5}$/],
   [CountryCode.SK, /^\d{3}[ ]?\d{2}$/],
   [CountryCode.SI, /^(SI-)?\d{4}$/],
