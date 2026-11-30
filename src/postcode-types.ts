@@ -80,6 +80,7 @@ export enum CountryCode {
   MY = 'MY',
   MV = 'MV',
   MT = 'MT',
+  MS = 'MS',
   MU = 'MU',
   MX = 'MX',
   MD = 'MD',
