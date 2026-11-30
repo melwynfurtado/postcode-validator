@@ -105,6 +105,7 @@ export enum CountryCode {
   SI = 'SI',
   ZA = 'ZA',
   LK = 'LK',
+  LC = 'LC',
   TJ = 'TJ',
   TH = 'TH',
   TN = 'TN',
