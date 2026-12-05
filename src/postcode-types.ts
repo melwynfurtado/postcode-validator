@@ -27,6 +27,7 @@ export enum CountryCode {
   KR = 'KR',
   CN = 'CN',
   TW = 'TW',
+  TT = 'TT',
   SG = 'SG',
   DZ = 'DZ',
   AD = 'AD',
