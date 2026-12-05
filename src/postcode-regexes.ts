@@ -89,6 +89,7 @@ export const POSTCODE_REGEXES: Map<string, RegExp> = new Map([
   [CountryCode.MY, /^\d{5}$/],
   [CountryCode.MV, /^\d{5}$/],
   [CountryCode.MT, /^[A-Z]{3}[ ]?\d{2,4}$/],
+  [CountryCode.MS, /^(MSR ?)?(1110|1120|1210|1230|1250|1310|1330|1350)$/],
   [CountryCode.MU, /^((\d|[A-Z])\d{4})?$/],
   [CountryCode.MX, /^\d{5}$/],
   [CountryCode.MD, /^(MD-?)?\d{4}$/],
