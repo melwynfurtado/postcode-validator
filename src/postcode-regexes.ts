@@ -114,6 +114,7 @@ export const POSTCODE_REGEXES: Map<string, RegExp> = new Map([
   [CountryCode.SI, /^(SI-)?\d{4}$/],
   [CountryCode.ZA, /^\d{4}$/],
   [CountryCode.LK, /^\d{5}$/],
+  [CountryCode.LC, /^LC\d{2} {0,2}\d{3}$/],
   [CountryCode.TJ, /^\d{6}$/],
   [CountryCode.TH, /^\d{5}$/],
   [CountryCode.TN, /^\d{4}$/],
