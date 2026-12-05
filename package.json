@@ -1,6 +1,6 @@
 {
   "name": "postcode-validator",
-  "version": "3.10.37",
+  "version": "3.10.38",
   "description": "Validate postcodes based on country",
   "license": "MIT",
   "repository": {
