@@ -64,6 +64,8 @@ describe('postcodeValidator', () => {
       { postcode: '050012', country: 'KZ' },
       { postcode: 'Z00Y5M3', country: 'KZ' },
       { postcode: 'z00y5m3', country: 'KZ' },
+      { postcode: '910001', country: 'CO' },
+      { postcode: '110111', country: 'CO' },
     ];
 
     expect.assertions(validPostcodes.length);
@@ -138,6 +140,8 @@ describe('postcodeValidator', () => {
       { postcode: 'Z00Y5M', country: 'KZ' },
       { postcode: 'Z00Y5M31', country: 'KZ' },
       { postcode: 'ZA0Y5M3', country: 'KZ' },
+      { postcode: '920001', country: 'CO' },
+      { postcode: '91000', country: 'CO' },
     ];
 
     expect.assertions(invalidPostcodes.length);
