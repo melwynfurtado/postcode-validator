@@ -172,6 +172,7 @@ export const POSTCODE_REGEXES: Map<string, RegExp> = new Map([
   [CountryCode.SZ, /^[HLMS]\d{3}$/],
   [CountryCode.TC, /^TKCA 1ZZ$/],
   [CountryCode.WF, /^986\d{2}$/],
+  [CountryCode.WS, /^(WS ?)?\d{4}$/],
   [CountryCode.XK, /^\d{5}$/],
   [CountryCode.YT, /^976\d{2}$/],
   [CountryCode.GI, /^GX11 1AA$/],

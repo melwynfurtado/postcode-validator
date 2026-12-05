@@ -163,6 +163,7 @@ export enum CountryCode {
   SZ = 'SZ',
   TC = 'TC',
   WF = 'WF',
+  WS = 'WS',
   XK = 'XK',
   YT = 'YT',
   PE = 'PE',
