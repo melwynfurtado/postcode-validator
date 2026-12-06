@@ -43,7 +43,7 @@ export const POSTCODE_REGEXES: Map<string, RegExp> = new Map([
   [CountryCode.AR, /^[A-HJ-NP-Z]\d{4}([A-Z]{3})?$/],
   [CountryCode.AM, /^(37)?\d{4}$/],
   [CountryCode.AZ, /^(AZ ?)?\d{4}$/],
-  [CountryCode.BH, /^((1[0-2]|[2-9])\d{2})?$/],
+  [CountryCode.BH, /^((1[0-2]|[1-9])\d{2})?$/],
   [CountryCode.BD, /^\d{4}$/],
   [CountryCode.BB, /^(BB\d{5})?$/],
   [CountryCode.BY, /^\d{6}$/],
