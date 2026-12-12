@@ -27,6 +27,7 @@ export const POSTCODE_REGEXES: Map<string, RegExp> = new Map([
   [CountryCode.NL, /^\d{4}[ ]?[A-Z]{2}$/],
   [CountryCode.BE, /^\d{4}$/],
   [CountryCode.DK, /^\d{4}$/],
+  [CountryCode.DJ, /^77(10[1-5]|[2-6]01)$/],
   [CountryCode.SE, /^(SE-)?\d{3}[ ]?\d{2}$/],
   [CountryCode.NO, /^\d{4}$/],
   [CountryCode.BR, /^\d{5}[\-]?\d{3}$/],

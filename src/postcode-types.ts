@@ -18,6 +18,7 @@ export enum CountryCode {
   NL = 'NL',
   BE = 'BE',
   DK = 'DK',
+  DJ = 'DJ',
   SE = 'SE',
   NO = 'NO',
   BR = 'BR',
