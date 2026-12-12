@@ -90,6 +90,7 @@ export enum CountryCode {
   MC = 'MC',
   MA = 'MA',
   NP = 'NP',
+  NR = 'NR',
   NZ = 'NZ',
   NI = 'NI',
   NG = 'NG',
